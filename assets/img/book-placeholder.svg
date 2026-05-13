@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="420" viewBox="0 0 320 420" role="img" aria-label="Book cover placeholder">
+  <rect width="320" height="420" fill="#e5e7eb"/>
+  <rect x="54" y="54" width="212" height="312" rx="10" fill="#ffffff"/>
+  <rect x="78" y="92" width="164" height="18" rx="4" fill="#94a3b8"/>
+  <rect x="78" y="128" width="122" height="12" rx="3" fill="#cbd5e1"/>
+  <rect x="78" y="282" width="164" height="10" rx="3" fill="#cbd5e1"/>
+  <rect x="78" y="308" width="102" height="10" rx="3" fill="#cbd5e1"/>
+  <path d="M112 180h96v56h-96z" fill="#dbeafe"/>
+  <path d="M124 224l20-24 18 18 16-14 20 20z" fill="#2563eb"/>
+</svg>
