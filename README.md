@@ -39,4 +39,3 @@ The app is configured to use:
 ```text
 librarydb
 ```
-
